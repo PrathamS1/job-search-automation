@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-25T11:35:05.845383+00:00",
+  "generated_at": "2026-11-26T11:20:05.544130+00:00",
   "count": 10,
   "jobs": [
     {
@@ -8,7 +8,7 @@
       "location": "Gurugram",
       "work_mode": "Remote",
       "salary": "Not disclosed",
-      "posted": "2026-11-23",
+      "posted": "2026-11-25",
       "source": "Greenhouse",
       "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=8221290"
     },
@@ -31,16 +31,6 @@
       "posted": "2026-11-20",
       "source": "Greenhouse",
       "apply_url": "https://www.okta.com/company/careers/opportunity/8079016?gh_jid=8079016"
-    },
-    {
-      "title": "Customer Support Engineer",
-      "company": "Vercel",
-      "location": "Remote - Australia",
-      "work_mode": "Remote",
-      "salary": "Not disclosed",
-      "posted": "2026-11-18",
-      "source": "Greenhouse",
-      "apply_url": "https://job-boards.greenhouse.io/vercel/jobs/6230763004"
     },
     {
       "title": "Head of APJ Deal Desk",
@@ -101,6 +91,16 @@
       "posted": "2026-11-23",
       "source": "Greenhouse",
       "apply_url": "https://www.okta.com/company/careers/opportunity/8301518?gh_jid=8301518"
+    },
+    {
+      "title": "Paid Media Specialist",
+      "company": "Kinsta",
+      "location": "UK Only",
+      "work_mode": "Remote",
+      "salary": "Not disclosed",
+      "posted": "2026-11-25",
+      "source": "RemoteOK",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-paid-media-specialist-kinsta-1138126"
     }
   ]
 }
