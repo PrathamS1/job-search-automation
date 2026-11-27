@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-26T11:20:05.544130+00:00",
+  "generated_at": "2026-11-27T11:13:41.797126+00:00",
   "count": 10,
   "jobs": [
     {
@@ -13,16 +13,6 @@
       "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=8221290"
     },
     {
-      "title": "Digital Solutions Manager (Recruiting Tech & Learning Platforms) ",
-      "company": "Okta",
-      "location": "Bengaluru, India",
-      "work_mode": "Hybrid",
-      "salary": "Not disclosed",
-      "posted": "2026-11-19",
-      "source": "Greenhouse",
-      "apply_url": "https://www.okta.com/company/careers/opportunity/8267278?gh_jid=8267278"
-    },
-    {
       "title": "Tax Senior Analyst, Foreign Compliance and Reporting",
       "company": "Okta",
       "location": "Bengaluru, India",
@@ -31,16 +21,6 @@
       "posted": "2026-11-20",
       "source": "Greenhouse",
       "apply_url": "https://www.okta.com/company/careers/opportunity/8079016?gh_jid=8079016"
-    },
-    {
-      "title": "Head of APJ Deal Desk",
-      "company": "Okta",
-      "location": "Singapore",
-      "work_mode": "Remote",
-      "salary": "Not disclosed",
-      "posted": "2026-11-19",
-      "source": "Greenhouse",
-      "apply_url": "https://www.okta.com/company/careers/opportunity/8222505?gh_jid=8222505"
     },
     {
       "title": "AE, Okta & Auth0",
@@ -91,6 +71,26 @@
       "posted": "2026-11-23",
       "source": "Greenhouse",
       "apply_url": "https://www.okta.com/company/careers/opportunity/8301518?gh_jid=8301518"
+    },
+    {
+      "title": "Technical Account Manager 2 - Mexico City",
+      "company": "Datadog",
+      "location": "Mexico City, Mexico",
+      "work_mode": "Hybrid",
+      "salary": "Not disclosed",
+      "posted": "2026-11-24",
+      "source": "Greenhouse",
+      "apply_url": "https://careers.datadoghq.com/detail/8315971/?gh_jid=8315971"
+    },
+    {
+      "title": "Commercial Account Executive",
+      "company": "Okta",
+      "location": "Melbourne; Sydney, New South Wales, Australia",
+      "work_mode": "Hybrid",
+      "salary": "Not disclosed",
+      "posted": "2026-11-24",
+      "source": "Greenhouse",
+      "apply_url": "https://www.okta.com/company/careers/opportunity/8287809?gh_jid=8287809"
     },
     {
       "title": "Paid Media Specialist",
