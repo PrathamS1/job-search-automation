@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-27T11:13:41.797126+00:00",
+  "generated_at": "2026-11-28T10:44:56.577355+00:00",
   "count": 10,
   "jobs": [
     {
@@ -11,36 +11,6 @@
       "posted": "2026-11-25",
       "source": "Greenhouse",
       "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=8221290"
-    },
-    {
-      "title": "Tax Senior Analyst, Foreign Compliance and Reporting",
-      "company": "Okta",
-      "location": "Bengaluru, India",
-      "work_mode": "On-site",
-      "salary": "Not disclosed",
-      "posted": "2026-11-20",
-      "source": "Greenhouse",
-      "apply_url": "https://www.okta.com/company/careers/opportunity/8079016?gh_jid=8079016"
-    },
-    {
-      "title": "AE, Okta & Auth0",
-      "company": "Okta",
-      "location": "Tokyo, Japan",
-      "work_mode": "Remote",
-      "salary": "Not disclosed",
-      "posted": "2026-11-20",
-      "source": "Greenhouse",
-      "apply_url": "https://www.okta.com/company/careers/opportunity/7992071?gh_jid=7992071"
-    },
-    {
-      "title": "Localization Coordinator",
-      "company": "Okta",
-      "location": "Poland",
-      "work_mode": "Remote",
-      "salary": "Not disclosed",
-      "posted": "2026-11-20",
-      "source": "Greenhouse",
-      "apply_url": "https://www.okta.com/company/careers/opportunity/7858260?gh_jid=7858260"
     },
     {
       "title": "Developer Experiences Manager",
@@ -91,6 +61,36 @@
       "posted": "2026-11-24",
       "source": "Greenhouse",
       "apply_url": "https://www.okta.com/company/careers/opportunity/8287809?gh_jid=8287809"
+    },
+    {
+      "title": "Customer Acceleration Localization Coordinator",
+      "company": "Okta",
+      "location": "Tokyo",
+      "work_mode": "Hybrid",
+      "salary": "Not disclosed",
+      "posted": "2026-11-25",
+      "source": "Greenhouse",
+      "apply_url": "https://www.okta.com/company/careers/opportunity/8416402?gh_jid=8416402"
+    },
+    {
+      "title": "Customer Success Manager (Tokyo)",
+      "company": "Okta",
+      "location": "Tokyo",
+      "work_mode": "Hybrid",
+      "salary": "Not disclosed",
+      "posted": "2026-11-26",
+      "source": "Greenhouse",
+      "apply_url": "https://www.okta.com/company/careers/opportunity/8419201?gh_jid=8419201"
+    },
+    {
+      "title": "Recruiter, R&D (AMER)",
+      "company": "GitLab",
+      "location": "Remote, Canada; Remote, United States",
+      "work_mode": "Remote",
+      "salary": "Not disclosed",
+      "posted": "2026-11-23",
+      "source": "Greenhouse",
+      "apply_url": "https://job-boards.greenhouse.io/gitlab/jobs/8912848002"
     },
     {
       "title": "Paid Media Specialist",
