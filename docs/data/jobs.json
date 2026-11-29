@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-28T10:44:56.577355+00:00",
-  "count": 10,
+  "generated_at": "2026-11-29T10:49:59.886258+00:00",
+  "count": 9,
   "jobs": [
     {
       "title": "Software Engineer 3 - Enterprise Architecture",
@@ -91,16 +91,6 @@
       "posted": "2026-11-23",
       "source": "Greenhouse",
       "apply_url": "https://job-boards.greenhouse.io/gitlab/jobs/8912848002"
-    },
-    {
-      "title": "Paid Media Specialist",
-      "company": "Kinsta",
-      "location": "UK Only",
-      "work_mode": "Remote",
-      "salary": "Not disclosed",
-      "posted": "2026-11-25",
-      "source": "RemoteOK",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-paid-media-specialist-kinsta-1138126"
     }
   ]
 }
