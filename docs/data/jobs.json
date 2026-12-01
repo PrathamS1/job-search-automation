@@ -1,7 +1,17 @@
 {
-  "generated_at": "2026-11-30T12:04:05.492091+00:00",
-  "count": 10,
+  "generated_at": "2026-12-01T19:44:52.016105+00:00",
+  "count": 9,
   "jobs": [
+    {
+      "title": "Recruiter, R&D (APJ)",
+      "company": "GitLab",
+      "location": "Bangalore, India",
+      "work_mode": "Remote",
+      "salary": "Not disclosed",
+      "posted": "2026-11-24",
+      "source": "Greenhouse",
+      "apply_url": "https://job-boards.greenhouse.io/gitlab/jobs/8956660002"
+    },
     {
       "title": "Software Engineer 3 - Enterprise Architecture",
       "company": "MongoDB",
@@ -18,7 +28,7 @@
       "location": "Remote - Australia",
       "work_mode": "Remote",
       "salary": "Not disclosed",
-      "posted": "2026-11-29",
+      "posted": "2026-11-30",
       "source": "Greenhouse",
       "apply_url": "https://job-boards.greenhouse.io/vercel/jobs/6230763004"
     },
@@ -28,29 +38,9 @@
       "location": "Hybrid - London",
       "work_mode": "Remote",
       "salary": "Not disclosed",
-      "posted": "2026-11-29",
+      "posted": "2026-11-30",
       "source": "Greenhouse",
       "apply_url": "https://job-boards.greenhouse.io/vercel/jobs/6270483004"
-    },
-    {
-      "title": "Technical Account Manager 2 - Dublin/London",
-      "company": "Datadog",
-      "location": "Dublin, Ireland; London, United Kingdom",
-      "work_mode": "Hybrid",
-      "salary": "Not disclosed",
-      "posted": "2026-11-23",
-      "source": "Greenhouse",
-      "apply_url": "https://careers.datadoghq.com/detail/8352757/?gh_jid=8352757"
-    },
-    {
-      "title": "Recruiting Operations Specialist, EMEA",
-      "company": "Okta",
-      "location": "Dublin",
-      "work_mode": "Hybrid",
-      "salary": "Not disclosed",
-      "posted": "2026-11-23",
-      "source": "Greenhouse",
-      "apply_url": "https://www.okta.com/company/careers/opportunity/8301518?gh_jid=8301518"
     },
     {
       "title": "Technical Account Manager 2 - Mexico City",
@@ -93,14 +83,14 @@
       "apply_url": "https://www.okta.com/company/careers/opportunity/8419201?gh_jid=8419201"
     },
     {
-      "title": "Recruiter, R&D (AMER)",
-      "company": "GitLab",
-      "location": "Remote, Canada; Remote, United States",
+      "title": "Mid-Market Account Manager (German Speaking)",
+      "company": "Vonage",
+      "location": "Europe",
       "work_mode": "Remote",
       "salary": "Not disclosed",
-      "posted": "2026-11-23",
-      "source": "Greenhouse",
-      "apply_url": "https://job-boards.greenhouse.io/gitlab/jobs/8912848002"
+      "posted": "2026-11-30",
+      "source": "RemoteOK",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-mid-market-account-manager-german-speaking-vonage-1138361"
     }
   ]
 }
