@@ -1,26 +1,26 @@
 {
-  "generated_at": "2026-12-01T19:44:52.016105+00:00",
-  "count": 9,
+  "generated_at": "2026-12-03T00:53:06.695051+00:00",
+  "count": 7,
   "jobs": [
-    {
-      "title": "Recruiter, R&D (APJ)",
-      "company": "GitLab",
-      "location": "Bangalore, India",
-      "work_mode": "Remote",
-      "salary": "Not disclosed",
-      "posted": "2026-11-24",
-      "source": "Greenhouse",
-      "apply_url": "https://job-boards.greenhouse.io/gitlab/jobs/8956660002"
-    },
     {
       "title": "Software Engineer 3 - Enterprise Architecture",
       "company": "MongoDB",
       "location": "Gurugram",
       "work_mode": "Remote",
       "salary": "Not disclosed",
-      "posted": "2026-11-25",
+      "posted": "2026-12-02",
       "source": "Greenhouse",
       "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=8221290"
+    },
+    {
+      "title": "Technical Support Engineer 2",
+      "company": "Twilio",
+      "location": "Remote - India",
+      "work_mode": "Remote",
+      "salary": "Not disclosed",
+      "posted": "2026-12-02",
+      "source": "Greenhouse",
+      "apply_url": "https://job-boards.greenhouse.io/twilio/jobs/8414242"
     },
     {
       "title": "Customer Support Engineer",
@@ -43,36 +43,6 @@
       "apply_url": "https://job-boards.greenhouse.io/vercel/jobs/6270483004"
     },
     {
-      "title": "Technical Account Manager 2 - Mexico City",
-      "company": "Datadog",
-      "location": "Mexico City, Mexico",
-      "work_mode": "Hybrid",
-      "salary": "Not disclosed",
-      "posted": "2026-11-24",
-      "source": "Greenhouse",
-      "apply_url": "https://careers.datadoghq.com/detail/8315971/?gh_jid=8315971"
-    },
-    {
-      "title": "Commercial Account Executive",
-      "company": "Okta",
-      "location": "Melbourne; Sydney, New South Wales, Australia",
-      "work_mode": "Hybrid",
-      "salary": "Not disclosed",
-      "posted": "2026-11-24",
-      "source": "Greenhouse",
-      "apply_url": "https://www.okta.com/company/careers/opportunity/8287809?gh_jid=8287809"
-    },
-    {
-      "title": "Customer Acceleration Localization Coordinator",
-      "company": "Okta",
-      "location": "Tokyo",
-      "work_mode": "Hybrid",
-      "salary": "Not disclosed",
-      "posted": "2026-11-25",
-      "source": "Greenhouse",
-      "apply_url": "https://www.okta.com/company/careers/opportunity/8416402?gh_jid=8416402"
-    },
-    {
       "title": "Customer Success Manager (Tokyo)",
       "company": "Okta",
       "location": "Tokyo",
@@ -81,6 +51,16 @@
       "posted": "2026-11-26",
       "source": "Greenhouse",
       "apply_url": "https://www.okta.com/company/careers/opportunity/8419201?gh_jid=8419201"
+    },
+    {
+      "title": "Corporate Account Executive, Okta",
+      "company": "Okta",
+      "location": "Tokyo",
+      "work_mode": "Hybrid",
+      "salary": "Not disclosed",
+      "posted": "2026-12-02",
+      "source": "Greenhouse",
+      "apply_url": "https://www.okta.com/company/careers/opportunity/8420186?gh_jid=8420186"
     },
     {
       "title": "Mid-Market Account Manager (German Speaking)",
