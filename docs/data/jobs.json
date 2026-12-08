@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T11:55:33.855992+00:00",
+  "generated_at": "2026-12-08T13:34:24.789176+00:00",
   "count": 10,
   "jobs": [
     {
@@ -23,16 +23,6 @@
       "apply_url": "https://jobs.elastic.co/jobs?gh_jid=8435432&gh_jid=8435432"
     },
     {
-      "title": "Technical Support Engineer 2",
-      "company": "Twilio",
-      "location": "Remote - India",
-      "work_mode": "Remote",
-      "salary": "Not disclosed",
-      "posted": "2026-12-04",
-      "source": "Greenhouse",
-      "apply_url": "https://job-boards.greenhouse.io/twilio/jobs/8414242"
-    },
-    {
       "title": "Associate, Marketing Technology",
       "company": "Elastic",
       "location": "Bangalore, India",
@@ -43,12 +33,22 @@
       "apply_url": "https://jobs.elastic.co/jobs?gh_jid=8337068&gh_jid=8337068"
     },
     {
+      "title": "Technical Support Engineer 2",
+      "company": "Twilio",
+      "location": "Remote - India",
+      "work_mode": "Remote",
+      "salary": "Not disclosed",
+      "posted": "2026-12-07",
+      "source": "Greenhouse",
+      "apply_url": "https://job-boards.greenhouse.io/twilio/jobs/8414242"
+    },
+    {
       "title": "Digital Solutions Manager (Recruiting Tech & Learning Platforms) ",
       "company": "Okta",
       "location": "Bengaluru, India",
       "work_mode": "Hybrid",
       "salary": "Not disclosed",
-      "posted": "2026-12-04",
+      "posted": "2026-12-07",
       "source": "Greenhouse",
       "apply_url": "https://www.okta.com/company/careers/opportunity/8267278?gh_jid=8267278"
     },
@@ -58,7 +58,7 @@
       "location": "Bengaluru, India",
       "work_mode": "On-site",
       "salary": "Not disclosed",
-      "posted": "2026-12-04",
+      "posted": "2026-12-07",
       "source": "Greenhouse",
       "apply_url": "https://www.okta.com/company/careers/opportunity/8288466?gh_jid=8288466"
     },
@@ -68,19 +68,9 @@
       "location": "Bengaluru, India",
       "work_mode": "On-site",
       "salary": "Not disclosed",
-      "posted": "2026-12-04",
+      "posted": "2026-12-07",
       "source": "Greenhouse",
       "apply_url": "https://www.okta.com/company/careers/opportunity/8003027?gh_jid=8003027"
-    },
-    {
-      "title": "Tax Senior Analyst, Foreign Compliance and Reporting",
-      "company": "Okta",
-      "location": "Bengaluru, India",
-      "work_mode": "On-site",
-      "salary": "Not disclosed",
-      "posted": "2026-12-04",
-      "source": "Greenhouse",
-      "apply_url": "https://www.okta.com/company/careers/opportunity/8079016?gh_jid=8079016"
     },
     {
       "title": "LATAM - Jr Solutions Developer",
@@ -101,6 +91,16 @@
       "posted": "2026-12-04",
       "source": "RemoteOK",
       "apply_url": "https://remoteOK.com/remote-jobs/remote-latam-virtual-events-coordinator-argentina-listed-for-platform-purposes-ruvixx-1138577"
+    },
+    {
+      "title": "Junior Talent Recruiter",
+      "company": "Spiralyze",
+      "location": "Asia",
+      "work_mode": "Remote",
+      "salary": "$9,600 - $14,400 (USD, RemoteOK)",
+      "posted": "2026-12-07",
+      "source": "RemoteOK",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-junior-talent-recruiter-spiralyze-1138709"
     }
   ]
 }
