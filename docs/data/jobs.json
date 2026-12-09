@@ -1,36 +1,46 @@
 {
-  "generated_at": "2026-12-08T13:34:24.789176+00:00",
+  "generated_at": "2026-12-09T15:17:44.388476+00:00",
   "count": 10,
   "jobs": [
-    {
-      "title": "Software Engineer 3 - Enterprise Architecture",
-      "company": "MongoDB",
-      "location": "Gurugram",
-      "work_mode": "Remote",
-      "salary": "Not disclosed",
-      "posted": "2026-12-03",
-      "source": "Greenhouse",
-      "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=8221290"
-    },
     {
       "title": "Associate, Marketing Operations",
       "company": "Elastic",
       "location": "Bangalore, India",
       "work_mode": "Remote",
       "salary": "Not disclosed",
-      "posted": "2026-12-04",
+      "posted": "2026-12-08",
       "source": "Greenhouse",
       "apply_url": "https://jobs.elastic.co/jobs?gh_jid=8435432&gh_jid=8435432"
     },
     {
-      "title": "Associate, Marketing Technology",
+      "title": "Consulting Architect - Platform",
+      "company": "Elastic",
+      "location": "India",
+      "work_mode": "Remote",
+      "salary": "Not disclosed",
+      "posted": "2026-12-08",
+      "source": "Greenhouse",
+      "apply_url": "https://jobs.elastic.co/jobs?gh_jid=7447426&gh_jid=7447426"
+    },
+    {
+      "title": "Sr Analyst, FP&A",
       "company": "Elastic",
       "location": "Bangalore, India",
       "work_mode": "Remote",
       "salary": "Not disclosed",
-      "posted": "2026-12-05",
+      "posted": "2026-12-08",
       "source": "Greenhouse",
-      "apply_url": "https://jobs.elastic.co/jobs?gh_jid=8337068&gh_jid=8337068"
+      "apply_url": "https://jobs.elastic.co/jobs?gh_jid=8034945&gh_jid=8034945"
+    },
+    {
+      "title": "Software Engineer 3 - Enterprise Architecture",
+      "company": "MongoDB",
+      "location": "Gurugram",
+      "work_mode": "Remote",
+      "salary": "Not disclosed",
+      "posted": "2026-12-08",
+      "source": "Greenhouse",
+      "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=8221290"
     },
     {
       "title": "Technical Support Engineer 2",
@@ -38,7 +48,7 @@
       "location": "Remote - India",
       "work_mode": "Remote",
       "salary": "Not disclosed",
-      "posted": "2026-12-07",
+      "posted": "2026-12-09",
       "source": "Greenhouse",
       "apply_url": "https://job-boards.greenhouse.io/twilio/jobs/8414242"
     },
@@ -48,19 +58,9 @@
       "location": "Bengaluru, India",
       "work_mode": "Hybrid",
       "salary": "Not disclosed",
-      "posted": "2026-12-07",
+      "posted": "2026-12-08",
       "source": "Greenhouse",
       "apply_url": "https://www.okta.com/company/careers/opportunity/8267278?gh_jid=8267278"
-    },
-    {
-      "title": "Commercial Account Executive",
-      "company": "Okta",
-      "location": "Bengaluru, India",
-      "work_mode": "On-site",
-      "salary": "Not disclosed",
-      "posted": "2026-12-07",
-      "source": "Greenhouse",
-      "apply_url": "https://www.okta.com/company/careers/opportunity/8288466?gh_jid=8288466"
     },
     {
       "title": "Enterprise Account Executive, Bengaluru",
@@ -68,7 +68,7 @@
       "location": "Bengaluru, India",
       "work_mode": "On-site",
       "salary": "Not disclosed",
-      "posted": "2026-12-07",
+      "posted": "2026-12-08",
       "source": "Greenhouse",
       "apply_url": "https://www.okta.com/company/careers/opportunity/8003027?gh_jid=8003027"
     },
@@ -83,14 +83,14 @@
       "apply_url": "https://remoteOK.com/remote-jobs/remote-latam-jr-solutions-developer-ruvixx-1138621"
     },
     {
-      "title": "LATAM- Virtual Events Coordinator  (Argentina Listed for Platform Purposes)",
-      "company": "Ruvixx",
-      "location": "Latin America",
+      "title": "Sales and Marketing Manager",
+      "company": "Valsoft Corporation",
+      "location": "Canada Only",
       "work_mode": "Remote",
       "salary": "Not disclosed",
-      "posted": "2026-12-04",
+      "posted": "2026-12-07",
       "source": "RemoteOK",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-latam-virtual-events-coordinator-argentina-listed-for-platform-purposes-ruvixx-1138577"
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-sales-and-marketing-manager-valsoft-corporation-1138729"
     },
     {
       "title": "Junior Talent Recruiter",
