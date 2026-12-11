@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T17:07:54.335431+00:00",
+  "generated_at": "2026-12-11T18:32:21.381957+00:00",
   "count": 10,
   "jobs": [
     {
@@ -23,16 +23,6 @@
       "apply_url": "https://jobs.elastic.co/jobs?gh_jid=7447426&gh_jid=7447426"
     },
     {
-      "title": "Sr Analyst, FP&A",
-      "company": "Elastic",
-      "location": "Bangalore, India",
-      "work_mode": "Remote",
-      "salary": "Not disclosed",
-      "posted": "2026-12-08",
-      "source": "Greenhouse",
-      "apply_url": "https://jobs.elastic.co/jobs?gh_jid=8034945&gh_jid=8034945"
-    },
-    {
       "title": "Software Engineer 3 - Enterprise Architecture",
       "company": "MongoDB",
       "location": "Gurugram",
@@ -48,7 +38,7 @@
       "location": "Remote - India",
       "work_mode": "Remote",
       "salary": "Not disclosed",
-      "posted": "2026-12-10",
+      "posted": "2026-12-11",
       "source": "Greenhouse",
       "apply_url": "https://job-boards.greenhouse.io/twilio/jobs/8414242"
     },
@@ -58,9 +48,19 @@
       "location": "Bengaluru, India",
       "work_mode": "Hybrid",
       "salary": "Not disclosed",
-      "posted": "2026-12-08",
+      "posted": "2026-12-11",
       "source": "Greenhouse",
-      "apply_url": "https://www.okta.com/company/careers/opportunity/8267278?gh_jid=8267278"
+      "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8267278"
+    },
+    {
+      "title": "Commercial Account Executive",
+      "company": "Okta",
+      "location": "Bengaluru, India",
+      "work_mode": "On-site",
+      "salary": "Not disclosed",
+      "posted": "2026-12-11",
+      "source": "Greenhouse",
+      "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8288466"
     },
     {
       "title": "Enterprise Account Executive, Bengaluru",
@@ -68,9 +68,9 @@
       "location": "Bengaluru, India",
       "work_mode": "On-site",
       "salary": "Not disclosed",
-      "posted": "2026-12-08",
+      "posted": "2026-12-11",
       "source": "Greenhouse",
-      "apply_url": "https://www.okta.com/company/careers/opportunity/8003027?gh_jid=8003027"
+      "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8003027"
     },
     {
       "title": "Tax Senior Analyst, Foreign Compliance and Reporting",
@@ -78,9 +78,9 @@
       "location": "Bengaluru, India",
       "work_mode": "On-site",
       "salary": "Not disclosed",
-      "posted": "2026-12-08",
+      "posted": "2026-12-11",
       "source": "Greenhouse",
-      "apply_url": "https://www.okta.com/company/careers/opportunity/8079016?gh_jid=8079016"
+      "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8079016"
     },
     {
       "title": "Sales and Marketing Manager",
