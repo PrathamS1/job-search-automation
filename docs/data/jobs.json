@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T18:32:21.381957+00:00",
+  "generated_at": "2026-12-12T17:11:15.594431+00:00",
   "count": 10,
   "jobs": [
     {
@@ -53,16 +53,6 @@
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8267278"
     },
     {
-      "title": "Commercial Account Executive",
-      "company": "Okta",
-      "location": "Bengaluru, India",
-      "work_mode": "On-site",
-      "salary": "Not disclosed",
-      "posted": "2026-12-11",
-      "source": "Greenhouse",
-      "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8288466"
-    },
-    {
       "title": "Enterprise Account Executive, Bengaluru",
       "company": "Okta",
       "location": "Bengaluru, India",
@@ -83,24 +73,34 @@
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8079016"
     },
     {
-      "title": "Sales and Marketing Manager",
-      "company": "Valsoft Corporation",
-      "location": "Canada Only",
+      "title": "Customer Support Engineer",
+      "company": "Vercel",
+      "location": "Remote - Australia",
       "work_mode": "Remote",
       "salary": "Not disclosed",
       "posted": "2026-12-07",
-      "source": "RemoteOK",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-sales-and-marketing-manager-valsoft-corporation-1138729"
+      "source": "Greenhouse",
+      "apply_url": "https://job-boards.greenhouse.io/vercel/jobs/6230763004"
     },
     {
-      "title": "Junior Talent Recruiter",
-      "company": "Spiralyze",
-      "location": "Asia",
+      "title": "Developer Experiences Manager",
+      "company": "Vercel",
+      "location": "Hybrid - London",
       "work_mode": "Remote",
-      "salary": "$9,600 - $14,400 (USD, RemoteOK)",
+      "salary": "Not disclosed",
       "posted": "2026-12-07",
-      "source": "RemoteOK",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-junior-talent-recruiter-spiralyze-1138709"
+      "source": "Greenhouse",
+      "apply_url": "https://job-boards.greenhouse.io/vercel/jobs/6270483004"
+    },
+    {
+      "title": "AE, Okta & Auth0",
+      "company": "Okta",
+      "location": "Tokyo, Japan",
+      "work_mode": "Remote",
+      "salary": "Not disclosed",
+      "posted": "2026-12-11",
+      "source": "Greenhouse",
+      "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=7992071"
     }
   ]
 }
