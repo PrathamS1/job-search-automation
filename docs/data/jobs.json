@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T17:11:15.594431+00:00",
+  "generated_at": "2026-12-13T16:28:24.561941+00:00",
   "count": 10,
   "jobs": [
     {
@@ -53,6 +53,16 @@
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8267278"
     },
     {
+      "title": "Commercial Account Executive",
+      "company": "Okta",
+      "location": "Bengaluru, India",
+      "work_mode": "On-site",
+      "salary": "Not disclosed",
+      "posted": "2026-12-11",
+      "source": "Greenhouse",
+      "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8288466"
+    },
+    {
       "title": "Enterprise Account Executive, Bengaluru",
       "company": "Okta",
       "location": "Bengaluru, India",
@@ -91,16 +101,6 @@
       "posted": "2026-12-07",
       "source": "Greenhouse",
       "apply_url": "https://job-boards.greenhouse.io/vercel/jobs/6270483004"
-    },
-    {
-      "title": "AE, Okta & Auth0",
-      "company": "Okta",
-      "location": "Tokyo, Japan",
-      "work_mode": "Remote",
-      "salary": "Not disclosed",
-      "posted": "2026-12-11",
-      "source": "Greenhouse",
-      "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=7992071"
     }
   ]
 }
