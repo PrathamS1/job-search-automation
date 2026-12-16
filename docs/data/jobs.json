@@ -1,37 +1,7 @@
 {
-  "generated_at": "2026-12-15T21:58:55.637492+00:00",
+  "generated_at": "2026-12-16T13:40:07.047076+00:00",
   "count": 10,
   "jobs": [
-    {
-      "title": "Associate, Marketing Operations",
-      "company": "Elastic",
-      "location": "Bangalore, India",
-      "work_mode": "Remote",
-      "salary": "Not disclosed",
-      "posted": "2026-12-08",
-      "source": "Greenhouse",
-      "apply_url": "https://jobs.elastic.co/jobs?gh_jid=8435432&gh_jid=8435432"
-    },
-    {
-      "title": "Consulting Architect - Platform",
-      "company": "Elastic",
-      "location": "India",
-      "work_mode": "Remote",
-      "salary": "Not disclosed",
-      "posted": "2026-12-08",
-      "source": "Greenhouse",
-      "apply_url": "https://jobs.elastic.co/jobs?gh_jid=7447426&gh_jid=7447426"
-    },
-    {
-      "title": "Software Engineer 3 - Enterprise Architecture",
-      "company": "MongoDB",
-      "location": "Gurugram",
-      "work_mode": "Remote",
-      "salary": "Not disclosed",
-      "posted": "2026-12-08",
-      "source": "Greenhouse",
-      "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=8221290"
-    },
     {
       "title": "Technical Support Engineer 2",
       "company": "Twilio",
@@ -91,6 +61,36 @@
       "posted": "2026-12-11",
       "source": "Greenhouse",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8222505"
+    },
+    {
+      "title": "Solutions Architect Lead, Japan",
+      "company": "Vercel",
+      "location": "Remote - Japan",
+      "work_mode": "Remote",
+      "salary": "Not disclosed",
+      "posted": "2026-12-15",
+      "source": "Greenhouse",
+      "apply_url": "https://job-boards.greenhouse.io/vercel/jobs/6293501004"
+    },
+    {
+      "title": "Web Developer",
+      "company": "Canonical",
+      "location": "Home based - Worldwide",
+      "work_mode": "Remote",
+      "salary": "Not disclosed",
+      "posted": "2026-12-15",
+      "source": "Greenhouse",
+      "apply_url": "https://job-boards.greenhouse.io/canonical/jobs/2804965"
+    },
+    {
+      "title": "Deal Operations Support",
+      "company": "Okta",
+      "location": "Philippines Remote",
+      "work_mode": "Remote",
+      "salary": "Not disclosed",
+      "posted": "2026-12-16",
+      "source": "Greenhouse",
+      "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8486741"
     },
     {
       "title": "Full-Stack Engineer (Frontend Leaning) - ElevenAI",
