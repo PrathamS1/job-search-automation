@@ -1,17 +1,7 @@
 {
-  "generated_at": "2026-12-21T09:26:13.015558+00:00",
+  "generated_at": "2026-12-22T09:23:05.099170+00:00",
   "count": 10,
   "jobs": [
-    {
-      "title": "Recruiter, R&D (APJ)",
-      "company": "GitLab",
-      "location": "Bangalore, India",
-      "work_mode": "Remote",
-      "salary": "Not disclosed",
-      "posted": "2026-12-18",
-      "source": "Greenhouse",
-      "apply_url": "https://job-boards.greenhouse.io/gitlab/jobs/8956660002"
-    },
     {
       "title": "Graduate Software Engineer, Open Source and Linux, Canonical Ubuntu",
       "company": "Canonical",
@@ -23,14 +13,24 @@
       "apply_url": "https://job-boards.greenhouse.io/canonical/jobs/8456286"
     },
     {
+      "title": "Recruiter, R&D (APJ)",
+      "company": "GitLab",
+      "location": "Bangalore, India",
+      "work_mode": "Remote",
+      "salary": "Not disclosed",
+      "posted": "2026-12-21",
+      "source": "Greenhouse",
+      "apply_url": "https://job-boards.greenhouse.io/gitlab/jobs/8956660002"
+    },
+    {
       "title": "Technical Support Engineer 2",
       "company": "Twilio",
       "location": "Remote - India",
       "work_mode": "Remote",
       "salary": "Not disclosed",
-      "posted": "2026-12-18",
+      "posted": "2026-12-21",
       "source": "Greenhouse",
-      "apply_url": "https://job-boards.greenhouse.io/twilio/jobs/8414242"
+      "apply_url": "https://job-boards.greenhouse.io/twilio/jobs/8473209"
     },
     {
       "title": "Solutions Architect Lead, Japan",
@@ -88,19 +88,19 @@
       "location": "Remote - Japan; Remote - Singapore",
       "work_mode": "Remote",
       "salary": "Not disclosed",
-      "posted": "2026-12-18",
+      "posted": "2026-12-21",
       "source": "Greenhouse",
       "apply_url": "https://job-boards.greenhouse.io/twilio/jobs/8494645"
     },
     {
-      "title": "Commercial Account Executive",
-      "company": "Okta",
-      "location": "Sydney, New South Wales, Australia",
+      "title": "Technical Account Manager 2 - Dublin/London",
+      "company": "Datadog",
+      "location": "Dublin, Ireland; London, United Kingdom",
       "work_mode": "Hybrid",
       "salary": "Not disclosed",
-      "posted": "2026-12-14",
+      "posted": "2026-12-17",
       "source": "Greenhouse",
-      "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8287809"
+      "apply_url": "https://careers.datadoghq.com/detail/8352757/?gh_jid=8352757"
     }
   ]
 }
