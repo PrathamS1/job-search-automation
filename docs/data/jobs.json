@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T09:23:05.099170+00:00",
+  "generated_at": "2026-12-23T08:59:04.555841+00:00",
   "count": 10,
   "jobs": [
     {
@@ -18,9 +18,19 @@
       "location": "Bangalore, India",
       "work_mode": "Remote",
       "salary": "Not disclosed",
-      "posted": "2026-12-21",
+      "posted": "2026-12-22",
       "source": "Greenhouse",
       "apply_url": "https://job-boards.greenhouse.io/gitlab/jobs/8956660002"
+    },
+    {
+      "title": "Software Engineer 3 - Enterprise Architecture",
+      "company": "MongoDB",
+      "location": "Gurugram",
+      "work_mode": "Remote",
+      "salary": "Not disclosed",
+      "posted": "2026-12-22",
+      "source": "Greenhouse",
+      "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=8221290"
     },
     {
       "title": "Technical Support Engineer 2",
@@ -28,29 +38,9 @@
       "location": "Remote - India",
       "work_mode": "Remote",
       "salary": "Not disclosed",
-      "posted": "2026-12-21",
+      "posted": "2026-12-22",
       "source": "Greenhouse",
       "apply_url": "https://job-boards.greenhouse.io/twilio/jobs/8473209"
-    },
-    {
-      "title": "Solutions Architect Lead, Japan",
-      "company": "Vercel",
-      "location": "Remote - Japan",
-      "work_mode": "Remote",
-      "salary": "Not disclosed",
-      "posted": "2026-12-15",
-      "source": "Greenhouse",
-      "apply_url": "https://job-boards.greenhouse.io/vercel/jobs/6293501004"
-    },
-    {
-      "title": "Web Developer",
-      "company": "Canonical",
-      "location": "Home based - Worldwide",
-      "work_mode": "Remote",
-      "salary": "Not disclosed",
-      "posted": "2026-12-15",
-      "source": "Greenhouse",
-      "apply_url": "https://job-boards.greenhouse.io/canonical/jobs/2804965"
     },
     {
       "title": "Deal Operations Support",
@@ -63,16 +53,6 @@
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8486741"
     },
     {
-      "title": "Strategic Account Executive",
-      "company": "Okta",
-      "location": "Massachusetts Remote",
-      "work_mode": "Remote",
-      "salary": "Not disclosed",
-      "posted": "2026-12-16",
-      "source": "Greenhouse",
-      "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8488176"
-    },
-    {
       "title": "Developer Experiences Manager",
       "company": "Vercel",
       "location": "Hybrid - London",
@@ -83,12 +63,22 @@
       "apply_url": "https://job-boards.greenhouse.io/vercel/jobs/6270483004"
     },
     {
+      "title": "Strategic Account Executive",
+      "company": "Okta",
+      "location": "Massachusetts Remote",
+      "work_mode": "Remote",
+      "salary": "Not disclosed",
+      "posted": "2026-12-22",
+      "source": "Greenhouse",
+      "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8488176"
+    },
+    {
       "title": "Forward Deployed Engineer",
       "company": "Twilio",
       "location": "Remote - Japan; Remote - Singapore",
       "work_mode": "Remote",
       "salary": "Not disclosed",
-      "posted": "2026-12-21",
+      "posted": "2026-12-22",
       "source": "Greenhouse",
       "apply_url": "https://job-boards.greenhouse.io/twilio/jobs/8494645"
     },
@@ -101,6 +91,16 @@
       "posted": "2026-12-17",
       "source": "Greenhouse",
       "apply_url": "https://careers.datadoghq.com/detail/8352757/?gh_jid=8352757"
+    },
+    {
+      "title": "Business Finance Manager",
+      "company": "Lyzr Inc.",
+      "location": "Bengaluru",
+      "work_mode": "Remote",
+      "salary": "Not disclosed",
+      "posted": "2026-12-22",
+      "source": "RemoteOK",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-business-finance-manager-lyzr-inc-1139406"
     }
   ]
 }
