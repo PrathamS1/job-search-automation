@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T08:59:04.555841+00:00",
+  "generated_at": "2026-12-24T09:09:50.633188+00:00",
   "count": 10,
   "jobs": [
     {
@@ -38,19 +38,9 @@
       "location": "Remote - India",
       "work_mode": "Remote",
       "salary": "Not disclosed",
-      "posted": "2026-12-22",
+      "posted": "2026-12-23",
       "source": "Greenhouse",
       "apply_url": "https://job-boards.greenhouse.io/twilio/jobs/8473209"
-    },
-    {
-      "title": "Deal Operations Support",
-      "company": "Okta",
-      "location": "Philippines Remote",
-      "work_mode": "Remote",
-      "salary": "Not disclosed",
-      "posted": "2026-12-16",
-      "source": "Greenhouse",
-      "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8486741"
     },
     {
       "title": "Developer Experiences Manager",
@@ -78,9 +68,19 @@
       "location": "Remote - Japan; Remote - Singapore",
       "work_mode": "Remote",
       "salary": "Not disclosed",
-      "posted": "2026-12-22",
+      "posted": "2026-12-23",
       "source": "Greenhouse",
       "apply_url": "https://job-boards.greenhouse.io/twilio/jobs/8494645"
+    },
+    {
+      "title": "GTM Recruiter",
+      "company": "Render",
+      "location": "Remote: United States",
+      "work_mode": "Remote",
+      "salary": "Not disclosed",
+      "posted": "2026-12-23",
+      "source": "Ashby",
+      "apply_url": "https://jobs.ashbyhq.com/render/44c43364-3f66-48b1-a906-35356ff70a53"
     },
     {
       "title": "Technical Account Manager 2 - Dublin/London",
