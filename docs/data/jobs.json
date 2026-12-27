@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T08:55:14.676571+00:00",
+  "generated_at": "2026-12-27T09:14:45.909380+00:00",
   "count": 10,
   "jobs": [
     {
@@ -83,16 +83,6 @@
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8050396"
     },
     {
-      "title": "Senior SMB Customer Account Executive (East)",
-      "company": "Okta",
-      "location": "Chicago, Illinois, United States; Washington D.C.",
-      "work_mode": "Hybrid",
-      "salary": "Not disclosed",
-      "posted": "2026-12-23",
-      "source": "Greenhouse",
-      "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8385863"
-    },
-    {
       "title": "Business Finance Manager",
       "company": "Lyzr Inc.",
       "location": "Bengaluru",
@@ -101,6 +91,16 @@
       "posted": "2026-12-22",
       "source": "RemoteOK",
       "apply_url": "https://remoteOK.com/remote-jobs/remote-business-finance-manager-lyzr-inc-1139406"
+    },
+    {
+      "title": "Full Stack Software Engineer",
+      "company": "SkyCell AG",
+      "location": "",
+      "work_mode": "Remote",
+      "salary": "Not disclosed",
+      "posted": "2026-12-26",
+      "source": "RemoteOK",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-full-stack-software-engineer-skycell-ag-1139530"
     }
   ]
 }
